@@ -8,12 +8,19 @@ node_modules/
 
 # Environment variables
 .env
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
 
 # Build output
 dist/
 build/
 client/dist/
 server/dist/
+coverage/
+.cache/
+**/.vite/
 
 # TypeScript
 *.tsbuildinfo
